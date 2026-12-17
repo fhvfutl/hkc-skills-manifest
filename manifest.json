@@ -1,8 +1,8 @@
 {
  "schema": "hkc.skills.manifest/v1",
  "count": 326,
- "golden_commit": "c88fd7011711e71d06921e40f06e3ca32c21c52e",
- "golden_files": 6672,
+ "golden_commit": "7691cfef26a7ebc60dce555e1755045effed9ca0",
+ "golden_files": 6676,
  "skills": [
   {
    "name": "1c-enterprise-deploy",
@@ -396,8 +396,8 @@
    "summary": "Search arXiv papers by keyword, author, category, or ID.",
    "sha256": "693550a09c4cf82ea8f29044f05d0c6f42c241888fc74ecb619cb7bc21a8daa1",
    "path": "skills/research/arxiv/SKILL.md",
-   "updated_at": "2026-12-17T09:43:14Z",
-   "uses": 1,
+   "updated_at": "2026-12-17T10:59:58Z",
+   "uses": 4,
    "success_rate": 1
   },
   {

@@ -396,8 +396,8 @@
    "summary": "Search arXiv papers by keyword, author, category, or ID.",
    "sha256": "693550a09c4cf82ea8f29044f05d0c6f42c241888fc74ecb619cb7bc21a8daa1",
    "path": "skills/research/arxiv/SKILL.md",
-   "updated_at": "2026-12-17T10:59:58Z",
-   "uses": 4,
+   "updated_at": "2026-12-17T12:15:34Z",
+   "uses": 8,
    "success_rate": 1
   },
   {
